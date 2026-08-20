@@ -9,7 +9,7 @@ source.include_exts = py,png,jpg,jpeg,kv,atlas,wav,mp3,json
 
 version = 1.0
 
-requirements = python3==3.12.9,hostpython3==3.12.9,kivy,android,jnius,https://github.com/MichaelStott/KivMob/archive/refs/heads/master.zip
+requirements = python3==3.11.9,hostpython3==3.11.9,kivy,android,jnius,https://github.com/MichaelStott/KivMob/archive/refs/heads/master.zip
 
 orientation = portrait
 fullscreen = 1
