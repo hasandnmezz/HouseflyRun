@@ -16,7 +16,7 @@ fullscreen = 1
 
 android.permissions = INTERNET,ACCESS_NETWORK_STATE
 
-android.api = 35
+android.api = 36
 android.minapi = 23
 
 android.ndk = 25b
@@ -31,3 +31,4 @@ android.enable_androidx = True
 
 log_level = 2
 warn_on_root = 1
+p4a.branch = develop
